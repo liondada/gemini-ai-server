@@ -1,0 +1,37 @@
+{
+  "name": "psychology-money-ai-server",
+  "version": "1.0.0",
+  "description": "AI Server for Psychology of Money book questions in Hebrew",
+  "main": "ai-server.js",
+  "scripts": {
+    "start": "node ai-server.js",
+    "dev": "nodemon ai-server.js"
+  },
+  "keywords": [
+    "ai",
+    "openai",
+    "psychology",
+    "money",
+    "hebrew",
+    "books"
+  ],
+  "author": "BookClubCast AI",
+  "license": "MIT",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.0.1",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "openai": "^4.28.4"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^0.17.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
